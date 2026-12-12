@@ -1,5 +1,53 @@
 # Progress
 
+## 2026-12-11 — PANW prep page for confirmed onsite (Mon Dec 14)
+
+- Added `content/companies/panw.md` — Principal MLE, Advanced Threat
+  Protection, JR-024724. Onsite CONFIRMED Mon Dec 14, 2026, 3200 Tannery
+  Way, Santa Clara, Bldg 3; check-in 12:15 (host Nicole Smith), panel
+  12:30–16:30 PT (Chao Huang, Qian Feng, Zeyu You, Yantian Hou, Wenfu
+  Feng), block held to 17:00; recruiter Savion Agard; HackerRank
+  https://hr.gs/d039f68
+- Round-type mapping NOT stated anywhere — page labels it INFERRED from
+  durations + the reported PANW loop and prepares every format for every
+  slot (fundamentals, malware/phishing classifier design, long-document
+  classification at high QPS, transformers/LLM deployment, behavioral).
+- 面经： 1point3acres searched first (standing rule) — verdict NONE
+  readable for 2025–2026 PANW MLE. Page grounds on 1 InterviewQuery
+  report (Dec 2023: fundamentals + code-a-binary-classifier +
+  precision/recall), Ratelys senior-MLE offer report (2026, 4 stages:
+  resume deep dive, transformers/LoRA, agent projects + 15-min coding,
+  LLM deployment/inference optimization, long-text classifier design),
+  Jointaro AI/ML + MLE reports (2025), TechPrep 2026 aggregate (61
+  first-hand reports), CleverPrep (malware-classifier design),
+  Dataford AI Engineer (RAG, drift, feedback loops) + PANW's own
+  Cortex XDR 6.0 blog (Oct 19, 2026) — all labeled OFFICIAL / REPORTED
+  / INFERRED; practice questions labeled REPORTED vs REPRESENTATIVE
+  PRACTICE. No comp discussion on the page (separate diligence matter).
+- Site rebuilt and verified locally (panw page renders, 40 pages /
+  26 companies). Also in this snapshot: applied-intuition.md and
+  sequen.md (finished pages, previously unpushed) + sierra.md Dec 2
+  confirmation update, so the pushed build output matches its sources.
+
+## 2026-12-01 — Sierra prep page refreshed for confirmed Systems Design screen
+
+- Rewrote `content/companies/sierra.md` for the Models-team Systems Design
+  screen (~1 hour; date TBD — Rui offered Dec 3 / 4 / 10 / 14, 2026,
+  10:00–11:00 AM PT). Ashby application submitted Nov 30 (Software
+  Engineer, Platform, SF on-site).
+- New: Sierra-tailored 7-step agent system-design framework; two worked
+  prompts mapped to Coupang/Pinterest background (cancellation/refund
+  agent; agent eval infrastructure with pass^k); 10-item failure-modes
+  checklist (nonsense tool output, loops, destructive actions, escalation);
+  pre-interview checklist.
+- The Oct 1 take-home / Plan → Build → Review loop is demoted to
+  background doctrine — explicitly NOT the confirmed round. Comp band
+  still unverified (flagged on the page).
+- Site rebuilt and verified (Sierra page renders with all new sections).
+  Published: NOT YET — GitHub connector push needs Rui's approval
+  (policy_denied in this run); changes committed locally as adf77b2,
+  awaiting approval to push to interview.huangrui.dev.
+
 ## 2026-11-20 — Google / YouTube prep page (Phase 1, Fri Dec 11)
 
 - Added `content/companies/google-youtube.md` — Staff Applied ML SWE,
